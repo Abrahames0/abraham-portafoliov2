@@ -1,5 +1,5 @@
 import { forwardRef } from "react"
-import { Github, Linkedin, Mail } from "lucide-react"
+import { Github, Instagram, Linkedin, Mail } from "lucide-react"
 import { AnimatedText } from "../AnimatedText"
 import { AnimatedLine } from "../AnimatedLine"
 
@@ -65,6 +65,7 @@ export const HeroSection = forwardRef<HTMLDivElement, HeroSectionProps>(({ isVis
                 {[
                   { Icon: Github, href: "https://github.com/Abrahames0", label: "GitHub" },
                   { Icon: Linkedin, href: "https://linkedin.com/in/abrahames", label: "LinkedIn" },
+                  { Icon: Instagram, href: "https://instagram.com/abrahames.js", label: "Instagram" },
                   { Icon: Mail, href: "mailto:abrahames0212@gmail.com", label: "Email" },
                 ].map(({ Icon, href, label }) => (
                   <a

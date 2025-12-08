@@ -1,5 +1,5 @@
 import { forwardRef } from "react"
-import { Github, Linkedin, Mail, ArrowDown } from "lucide-react"
+import { Github, Linkedin, Mail, ArrowDown, Icon, Instagram } from "lucide-react"
 
 interface MobileStoryHeroProps {
   isVisible: boolean
@@ -62,6 +62,7 @@ export const MobileStoryHero = forwardRef<HTMLDivElement, MobileStoryHeroProps>(
             {[
               { Icon: Github, href: "https://github.com/Abrahames0", label: "GitHub" },
               { Icon: Linkedin, href: "https://linkedin.com/in/abrahames", label: "LinkedIn" },
+              { Icon: Instagram, href: "https://instagram.com/abrahames.js", label: "Instagram" },
               { Icon: Mail, href: "mailto:abrahames0212@gmail.com", label: "Email" },
             ].map(({ Icon, href, label }) => (
               <a

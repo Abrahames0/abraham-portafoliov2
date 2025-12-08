@@ -37,13 +37,23 @@ interface ProjectsSectionProps {
 }
 
 const GITHUB_USERNAME = "Abrahames0"
-const MAX_GITHUB_REPOS = 5
+const MAX_GITHUB_REPOS = 4
 
 const manualProjects: ManualProject[] = [
-   {
+  {
     id: "manual-1",
+    name: "Lakam ha",
+    description: "Plataforma para empresa líder en la operación de FPSO en México.",
+    url: "https://lakamha.mx",
+    homepage: "https://lakamha.mx",
+    language: "TypeScript",
+    topics: ["Astro", "React", "Tailwind CSS"],
+    year: "2025",
+  },
+   {
+    id: "manual-2",
     name: "Guardian Inteligente",
-    description: "Plataforma de un sistema de seguridad integral que utiliza inteligencia artificial, videovigilancia avanzada drones y conectividad en tiempo real para detectar riesgos",
+    description: "Plataforma para empresa de seguridad integral que utiliza inteligencia artificial, videovigilancia avanzada drones y conectividad en tiempo real para detectar riesgos",
     url: "https://guardianinteligente.com",
     homepage: "https://guardianinteligente.com",
     language: "TypeScript",
@@ -51,9 +61,9 @@ const manualProjects: ManualProject[] = [
     year: "2025",
   },
   {
-    id: "manual-2",
+    id: "manual-3",
     name: "Petrus by SoftOil",
-    description: "Plataforma de un sistema de gestion de gasolineras que ayuda a obtener los valores de incertumbre de inventario de combustible en tiempo real utilizando sensores IoT y analítica avanzada.",
+    description: "Plataforma de sistema de gestion de gasolineras que ayuda a obtener los valores de incertumbre de inventario de combustible en tiempo real utilizando sensores IoT y analítica avanzada.",
     url: "https://petrus.softoil.com.mx",
     homepage: "https://petrus.softoil.com.mx",
     language: "TypeScript",
@@ -61,7 +71,7 @@ const manualProjects: ManualProject[] = [
     year: "2025",
   },
   {
-    id: "manual-3",
+    id: "manual-4",
     name: "Coneecta Gto",
     description: "Plataforma para conectar la busqueda de empleo conectando a empresas y candidatos en el estado de Guanajuato.",
     url: "https://coneecta.guanajuato.gob.mx",
@@ -213,8 +223,9 @@ export const ProjectsSection = forwardRef<HTMLDivElement, ProjectsSectionProps>(
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="underline hover:opacity-80"
+                  aria-label="Visit Abraham Espinoza's GitHub profile"
                 >
-                  @{GITHUB_USERNAME}
+                  @{GITHUB_USERNAME} on GitHub
                 </a>
               </p>
             </div>
@@ -241,6 +252,7 @@ export const ProjectsSection = forwardRef<HTMLDivElement, ProjectsSectionProps>(
                 href={project.url}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`View ${project.name} project details`}
                 className={`group block p-6 sm:p-8 border border-gray-200 rounded-xl hover:border-gray-400 hover:shadow-lg transition-all duration-500 interactive ${
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
@@ -301,17 +313,18 @@ export const ProjectsSection = forwardRef<HTMLDivElement, ProjectsSectionProps>(
 
                   {project.homepage && (
                     <div className="pt-2">
-                      <span 
+                      <button 
                         onClick={(e) => {
                           e.preventDefault()
                           e.stopPropagation()
                           window.open(project.homepage!, "_blank")
                         }}
-                        className="inline-flex items-center text-xs tracking-wider opacity-60 hover:opacity-100 transition-opacity"
+                        aria-label={`Visit ${project.name} live website`}
+                        className="inline-flex items-center text-xs tracking-wider opacity-60 hover:opacity-100 transition-opacity cursor-pointer"
                       >
-                        View live demo
+                        Visit {project.name} live site
                         <ArrowUpRight className="w-3 h-3 ml-1" />
-                      </span>
+                      </button>
                     </div>
                   )}
                 </div>
@@ -331,9 +344,10 @@ export const ProjectsSection = forwardRef<HTMLDivElement, ProjectsSectionProps>(
               href={`https://github.com/${GITHUB_USERNAME}?tab=repositories`}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="View all repositories on Abraham Espinoza's GitHub profile"
               className="inline-flex items-center px-6 py-3 border border-gray-300 rounded-full text-sm tracking-wider hover:bg-gray-100 transition-colors interactive"
             >
-              View all repositories
+              View all GitHub repositories
               <ArrowUpRight className="w-4 h-4 ml-2" />
             </a>
           </div>

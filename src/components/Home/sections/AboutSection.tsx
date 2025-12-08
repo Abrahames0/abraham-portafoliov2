@@ -52,7 +52,7 @@ export const AboutSection = forwardRef<HTMLDivElement, AboutSectionProps>(({ isV
               >
                 <div>
                   <div className="text-xs sm:text-sm font-mono opacity-60 mb-2">LOCATION</div>
-                  <div className="text-base sm:text-lg">Mexico City, Mexico</div>
+                  <div className="text-base sm:text-lg">Mexico, Mexico</div>
                 </div>
                 <div>
                   <div className="text-xs sm:text-sm font-mono opacity-60 mb-2">EXPERIENCE</div>
