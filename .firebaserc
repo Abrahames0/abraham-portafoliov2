@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "portafolio-abrahames"
+  },
+  "targets": {
+    "portafolio-abrahames": {
+      "hosting": {
+        "v2": [
+          "v2-abrahames-dev"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
